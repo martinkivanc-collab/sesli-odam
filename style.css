@@ -1,0 +1,141 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #141827, #283456);
+  font-family: Arial, sans-serif;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+.logo {
+  font-size: 55px;
+}
+
+h1 {
+  margin-bottom: 8px;
+}
+
+header p {
+  color: #b9c3da;
+}
+
+.panel {
+  background: #222d45;
+  padding: 25px;
+  border-radius: 20px;
+  margin-top: 25px;
+  box-shadow: 0 15px 40px #0004;
+}
+
+button, input {
+  width: 100%;
+  padding: 15px;
+  border: 0;
+  border-radius: 11px;
+  font-size: 16px;
+  margin-top: 12px;
+}
+
+button {
+  background: #7658e8;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:disabled {
+  opacity: .5;
+  cursor: wait;
+}
+
+button:hover {
+  filter: brightness(1.1);
+}
+
+input {
+  background: #394662;
+  color: white;
+  outline: none;
+}
+
+input::placeholder {
+  color: #bdc5d6;
+}
+
+.secondary {
+  background: #465574;
+}
+
+.separator {
+  color: #aab5ce;
+  margin: 18px;
+  font-size: 12px;
+}
+
+.hidden {
+  display: none;
+}
+
+.room-label {
+  color: #b9c3da;
+  font-size: 12px;
+}
+
+.room-code {
+  font-size: 25px;
+  font-weight: bold;
+  letter-spacing: 4px;
+  margin: 12px;
+}
+
+#status {
+  margin: 22px 0;
+  color: #aebbd5;
+}
+
+#participants {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.person {
+  background: #394662;
+  border-radius: 12px;
+  padding: 12px;
+  min-width: 100px;
+}
+
+.mic {
+  background: #16a34a;
+}
+
+.mic.muted {
+  background: #dc3545;
+}
+
+.leave {
+  background: #465574;
+}
+
+footer {
+  margin-top: 25px;
+  color: #aab5ce;
+  font-size: 12px;
+}

@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sesli Odam</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/peerjs@1.5.5/dist/peerjs.min.js"></script>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div class="logo">🎧</div>
+      <h1>Sesli Odam</h1>
+      <p>Arkadaşlarınla sesli sohbet et.</p>
+    </header>
+
+    <section id="entry" class="panel">
+      <button id="createBtn">Yeni Oda Oluştur</button>
+
+      <div class="separator">VEYA</div>
+
+      <input id="roomInput" placeholder="Arkadaşının oda kodu">
+      <button id="joinBtn" class="secondary">Odaya Katıl</button>
+    </section>
+
+    <section id="chat" class="panel hidden">
+      <p class="room-label">ODA KODUN</p>
+      <div class="room-code" id="roomCode"></div>
+      <button id="copyBtn" class="secondary">Bağlantıyı Kopyala</button>
+
+      <div id="status">Bağlantı bekleniyor...</div>
+      <div id="participants"></div>
+
+      <button id="micBtn" class="mic">🎙️ Mikrofonu Kapat</button>
+      <button id="leaveBtn" class="leave">Odadan Ayrıl</button>
+    </section>
+
+    <footer>Sesli Odam · Basit ve ücretsiz</footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

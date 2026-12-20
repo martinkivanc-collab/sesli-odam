@@ -62,7 +62,7 @@ function addAudio(call) {
     audio.srcObject = remoteStream;
 
     audio.play().catch(() => {
-      updateStatus("Ses için ekrana dokun.");
+      updateStatus("a.");
     });
   });
 
@@ -142,7 +142,7 @@ function setupHostConnections() {
 
         callPeer(conn.peer);
         updateParticipants();
-        updateStatus("Arkadaşın katıldı!");
+        updateStatus("a!");
       }
     });
 
@@ -176,7 +176,7 @@ function setupGuest(host) {
 
   conn.on("open", () => {
     conn.send({ type: "join" });
-    updateStatus("Odaya bağlandın!");
+    updateStatus("a!");
   });
 
   conn.on("data", (message) => {
@@ -188,7 +188,7 @@ function setupGuest(host) {
       });
 
       updateParticipants();
-      updateStatus("Sohbete bağlandın!");
+      updateStatus("an!");
     }
 
     if (message.type === "new") {
@@ -205,7 +205,7 @@ function setupGuest(host) {
   });
 
   conn.on("error", () => {
-    updateStatus("Oda bağlantısı başarısız.");
+    updateStatus("a.");
   });
 }
 
@@ -216,7 +216,7 @@ async function startRoom(code, host) {
   isHost = host;
 
   try {
-    updateStatus("Mikrofon izni bekleniyor...");
+    updateStatus("Maa...");
 
     localStream = await navigator.mediaDevices
       .getUserMedia({
@@ -242,11 +242,11 @@ async function startRoom(code, host) {
         setupHostConnections();
         receiveCall();
         updateParticipants();
-        updateStatus("Odan hazır! Arkadaşlarını bekle.");
+        updateStatus("a.");
       } else {
         setupGuestConnections();
         setupGuest(hostId(roomCode));
-        updateStatus("Odaya bağlanılıyor...");
+        updateStatus("a...");
       }
     });
 
@@ -255,20 +255,20 @@ async function startRoom(code, host) {
 
       updateStatus(
         error.type === "unavailable-id"
-          ? "Bu oda kodu kullanımda. Yeni oda oluştur."
-          : "Bağlantı hatası: " + error.type
+          ? "a."
+          : "a: " + error.type
       );
     });
 
     peer.on("disconnected", () => {
-      updateStatus("Sunucuyla bağlantı kesildi.");
+      updateStatus("a.");
     });
 
   } catch (error) {
     console.error(error);
 
     alert(
-      "Mikrofon açılamadı. Tarayıcı mikrofon iznini kontrol et."
+      "a."
     );
 
     cleanup();
@@ -312,9 +312,9 @@ $("copyBtn").onclick = async () => {
       location.href
     );
 
-    updateStatus("Oda bağlantısı kopyalandı!");
+    updateStatus("a!");
   } catch {
-    updateStatus("Bağlantı kopyalanamadı.");
+    updateStatus("a");
   }
 };
 
@@ -328,8 +328,8 @@ $("micBtn").onclick = () => {
   });
 
   $("micBtn").textContent = muted
-    ? "🔇 Mikrofonu Aç"
-    : "🎙️ Mikrofonu Kapat";
+    ? "🔇 mik aç kral"
+    : "🎙️ mik kapa";
 
   $("micBtn").classList.toggle("muted", muted);
 };
